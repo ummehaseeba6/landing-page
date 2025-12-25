@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head><style>
+    form{
+max-width: 500px;
+margin: auto;
+padding: 20px;
+background-color: rgb(19, 28, 72);
+border-radius: 10px;
+box-shadow: 0,4px,6px;
+font-family: Arial, Helvetica, sans-serif;
+}
+form label{
+display: block;
+margin-bottom: 5px;
+font-weight: bold;
+color: black;
+}
+form input{
+width: 100%;
+padding: 10px;
+margin-bottom: 15px;
+border: 1px solid;
+border-radius: 5px;
+box-sizing: border-box;
+font-size: 16px;
+}
+form input::placeholder{
+color: grey;
+font-style: italic;
+}
+</style>
+<body>
+      <form>
+<label for="fname">First Name:</label>
+<input type="text" placeholder="first name" id="fname" name="fname" required> <br> <hr>
+<label for="lname">Last Name:</label> 
+<input type="text" placeholder="last name" id="lname" name="lname" required> <br> <hr>
+<label for="fname">Father's Name:</label>
+<input type="text"  placeholder="father's name" id="fname" name="fname" required> <br> <hr>
+<label for="email">Email Address:</label>
+<input type="text" placeholder="your email" id="email" name="email" required> <br> <hr>
+<label for="phone num">Phone Number:</label>
+<input type="text" placeholder="+92**********" id="phone num" name="phone num" required> <br> <hr>
+<label for="cnic">CNIC Num:</label>
+<input type="text" placeholder="42..............." id="cnic" name="cnic" required> <br> <hr>
+<label for="address">Address:</label>
+<input type="text" placeholder="address" id="address" name="address" required> <br> <hr>
+<input type="Submit"> <hr>
+    </form>
+</body>
+</html>
